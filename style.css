@@ -52,6 +52,20 @@ header nav a:hover {
     overflow-x: auto;
 }
 #home{
-    background-color:#e9eee9;
+    background-color:#FFCC99;
     text-align:center;
+    padding:10px;
+}
+#home h2{
+    font-size:20px;
+}
+#home p{
+    font-size:16px;
+}
+button{
+    background-color:#FFCC99;
+    color:#154925;
+    padding:10px;
+    border-radius:5px;
+    border:2px solid #154925;
 }
