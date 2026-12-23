@@ -10,7 +10,6 @@
 <body>
     <header>
         <h1>Campus Canteen</h1>
-    </header>
     <nav>
         <a href="#home">Home</a>
         <a href="#variables">Variables & Scope</a>
@@ -20,14 +19,65 @@
         <a href="#popups">Popup Boxes</a>
         <a href="#menu">Food Menu</a>
     </nav>
+    </header>
     <section id="home">
         <h2>Welcome to Javascript Lab</h2>
         <p>This project demonstrates JavaScript concepts through a Campus Canteen Ordering System</p>
     </section>
     <section id="variables">
-        <h2>JavaScript Variables & Scope</h2>
-        <button>Explore Variable Scope</button>
-    </section>
+         <h2>JavaScript Variables & Scope</h2>
+        <p class="module-description">
+        Variables are used to store data in JavaScript.
+        JavaScript provides three ways to declare variables:
+        var, let and const.
+        </p>
+         <div class="concept">
+            <h3>1. var</h3>
+            <p>
+            The var keyword is used to declare variables.
+            It can be reassigned and redeclared.
+             </p>
+        <h4>Example:</h4>
+        <pre>
+        var food = "Dosa";
+        food = "Biryani";
+        console.log(food);
+        </pre>
+         </div>
+        <div class="concept">
+         <h3>2. let</h3>
+             <p>
+            The let keyword declares a block-scoped variable.
+            Its value can be changed, but it cannot be
+            redeclared in the same scope.
+            </p>
+        <h4>Example:</h4>
+        <pre>
+        let price = 60;
+        price = 80;
+        console.log(price);
+        </pre>
+    </div>
+    <div class="concept">
+        <h3>3. const</h3>
+        <p>
+            The const keyword declares a block-scoped variable.
+            Its value cannot be reassigned.
+        </p>
+        <h4>Example:</h4>
+        <pre>
+        const canteenName = "Campus Canteen";
+        console.log(canteenName);
+        </pre>
+        </div>
+         <button onclick="showVariables()">
+        Run Examples
+         </button>
+        <div id="output">
+        <h3>Output will appear here</h3>
+        </div>
+     </section>
+
     <section id="functions">
         <h2>JavaScript Functions</h2>
         <button>Execute Functions</button>
