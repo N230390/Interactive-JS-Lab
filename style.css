@@ -69,3 +69,21 @@ button{
     border-radius:5px;
     border:2px solid #154925;
 }
+#scope pre {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+    overflow-x: auto;
+}
+#functions pre {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+    overflow-x: auto;
+}

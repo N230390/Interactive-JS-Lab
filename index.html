@@ -77,10 +77,149 @@
         <h3>Output will appear here</h3>
         </div>
      </section>
-
+     <section id="scope">
+        <h2>JavaScript Scope</h2>
+        <p class="intro">
+            Scope determines where variables can be accessed
+            in a JavaScript program. JavaScript has different
+            types of scope.
+        </p>
+        <!-- GLOBAL SCOPE -->
+        <div class="scope-card">
+            <h3>1. Global Scope</h3>
+            <p>
+                A variable declared outside all functions and
+                blocks can be accessed from different parts
+                of the program.
+            </p>
+            <pre>
+            const canteenName = "RGUKT Canteen";
+            function showCanteen() {
+             console.log(canteenName);}
+            </pre>
+        </div>
+        <!-- FUNCTION SCOPE -->
+        <div class="scope-card">
+            <h3>2. Function Scope</h3>
+            <p>
+                Variables declared inside a function are
+                accessible within that function.
+            </p>
+            <pre>
+            function showOrder() {
+            let foodItem = "Biryani";
+             console.log(foodItem);}
+            </pre>
+        </div>
+        <!-- BLOCK SCOPE -->
+        <div class="scope-card">
+            <h3>3. Block Scope</h3>
+            <p>
+                Variables declared using let and const inside
+                a block are accessible only within that block.
+            </p>
+            <pre>
+            if (true) {
+             let quantity = 2;
+             const food = "Dosa";
+             console.log(quantity);
+             console.log(food);}
+            </pre>
+        </div>
+        <!-- LEXICAL SCOPE -->
+        <div class="scope-card">
+            <h3>4. Lexical Scope</h3>
+            <p>
+                An inner function can access variables declared
+                in its outer function.
+            </p>
+            <pre>
+            function orderFood() {
+             let food = "Fried Rice";
+             function displayFood() {
+             console.log(food);}
+              displayFood();}
+            </pre>
+        </div>
+        <!-- DEMONSTRATION BUTTON -->
+        <div class="demo-area">
+            <h3>Explore Scope Demonstration</h3>
+            <p>
+                Click the button below to see the output
+                of all four types of scope.
+            </p>
+            <button onclick="showAllScopes()">
+                Explore All Scopes
+            </button>
+            <div class="output-box">
+                <h3>Output:</h3>
+                <pre id="scopeoutput">
+                Click the button to see the scope demonstrations.
+                </pre>
+            </div>
+        </div>
+    </section>
     <section id="functions">
         <h2>JavaScript Functions</h2>
-        <button>Execute Functions</button>
+        <p class="intro">
+        Functions are reusable blocks of code that perform a specific task.
+        They help us avoid repeating the same code.
+    </p>
+    <div class="function-card">
+        <h3>1. Function Declaration</h3>
+        <p>A function defined using the function keyword.</p>
+        <pre>
+        function greet() {
+        return "Welcome to RGUKT Canteen";
+        }
+        </pre>
+    </div>
+    <div class="function-card">
+        <h3>2. Function Expression</h3>
+        <p>A function stored inside a variable.</p>
+        <pre>
+        const welcome = function() {
+        return "Welcome Student";
+        };
+        </pre>
+    </div>
+    <div class="function-card">
+        <h3>3. Arrow Function</h3>
+        <p>A shorter way of writing a function using the arrow symbol.</p>
+        <pre>
+        const add = (a, b) => {
+        return a + b;};
+        </pre>
+    </div>
+    <div class="function-card">
+        <h3>4. Anonymous Function</h3>
+        <p>A function without a name, assigned to a variable here.</p>
+        <pre>
+        const message = function() {
+        return "Order placed successfully";};
+        </pre>
+    </div>
+    <div class="function-card">
+        <h3>5. IIFE</h3>
+        <p>An Immediately Invoked Function Expression runs immediately
+        when it is defined.</p>
+        <pre>
+        (function() {
+        console.log("IIFE executed");})();
+        </pre>
+    </div>
+    <div class="demo-area">
+        <h3>Explore Function Demonstrations</h3>
+        <button onclick="showFunctionExamples()">
+            Explore All Functions
+        </button>
+        <div class="output-box">
+            <h3>Output:</h3>
+            <pre id="functionsOutput">
+            Click the button to see function examples.
+            </pre>
+        </div>
+    </div>
     </section>
     <section id="events">
         <h2>JavaScript Events</h2>
