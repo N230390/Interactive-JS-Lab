@@ -1,4 +1,4 @@
-/* General Page Styling */
+
 body {
     margin: 0;
     padding: 0;
@@ -6,7 +6,6 @@ body {
     font-family: Arial, sans-serif;
     color: #333;
 }
-/* Main Section Card Design */
 section {
     background-color: white;
     margin: 25px auto;
@@ -17,26 +16,22 @@ section {
     border-top: 4px solid #154925;
     box-sizing: border-box;
 }
-/* Section Headings */
 section h2 {
     color: #154925;
     border-bottom: 2px solid #ffcc99;
     padding-bottom: 10px;
 }
-/* Home Section */
 #home {
     background-color: #ffcc99;
     text-align: center;
     border-top: none;
 }
-/* Card Hover Effect */
 section:not(#home) {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 section:not(#home):hover {
     box-shadow: 0 5px 16px rgba(21, 73, 37, 0.18);
 }
-/* Header */
 header {
     background-color: #154925;
     color: white;
@@ -45,18 +40,15 @@ header {
     align-items: center;
     padding: 20px 40px;
 }
-/* Header Title */
 header h1 {
     font-size: 28px;
     margin: 0;
 }
-/* Navigation Bar */
 header nav {
     display: flex;
     align-items: center;
     gap: 20px;
 }
-/* Navigation Links */
 header nav a {
     color: white;
     text-decoration: none;
@@ -274,4 +266,72 @@ button{
 }
 #total6 {
     color: #154925;
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+        gap: 15px;
+    }
+    header h1 {
+        font-size: 23px;
+    }
+    header nav {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+    header nav a {
+        font-size: 14px;
+        text-align: center;
+        width: 90%;
+    }
+    section {
+        width: 94%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+    section h2 {
+        font-size: 20px;
+    }
+    section h3 {
+        font-size: 17px;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+    input,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    pre {
+        font-size: 13px;
+        overflow-x: auto;
+        white-space: pre;
+    }
+
+    .menu-container {
+        flex-direction: column;
+    }
+    .menu-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    #output,
+    #scopeoutput,
+    #functionsOutput,
+    #mouseOutput,
+    #keyOutput,
+    #formOutput,
+    #triggerOutput,
+    #popupOutput,
+    #cartItems6,
+    #orderOutput6 {
+        font-size: 14px;
+        overflow-wrap: break-word;
+    }
 }

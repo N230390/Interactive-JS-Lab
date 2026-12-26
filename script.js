@@ -214,7 +214,6 @@ document.getElementById("autoClickButton")
     triggerOutput.textContent =
         "Target button clicked programmatically!";
 });
-// F. DISPATCHING A CUSTOM EVENT
 document.addEventListener("itemAdded", function(event) {
     triggerOutput.textContent =
         "Custom event triggered: " + event.detail;
@@ -226,7 +225,6 @@ document.getElementById("customEventButton")
     });
     document.dispatchEvent(customEvent);
 });
-// MODULE 5: JAVASCRIPT POPUP BOXES
 const popupOutput = document.getElementById("popupOutput");
 // A. ALERT BOX
 document.getElementById("alertButton")
@@ -266,20 +264,17 @@ const foodItems6 = [
     { id: 4, name: "Sandwich", price: 50 },
     { id: 5, name: "Fresh Juice", price: 40 }
 ];
-// B. FUNCTIONS
-// Function declaration: Calculate subtotal
+
 function calculateSubtotal6() {
     return cart6.reduce(function(total, item) {
         return total + item.price * item.quantity;
     }, 0);
 }
-// Function expression: Calculate GST
 const calculateGST6 = function(amount) {
     return amount * gstRate6 / 100;
 };
 // Arrow function: Calculate discount (10%)
 const calculateDiscount6 = (amount) => amount * 10 / 100;
-// C. DISPLAY CART AND BILL
 function displayCart6() {
     const cartDisplay = document.getElementById("cartItems6");
     if (cart6.length === 0) {
@@ -308,7 +303,6 @@ function displayCart6() {
 
     updateBill6();
 }
-// Calculate and display final bill
 function updateBill6() {
     const subtotal = calculateSubtotal6();
     const gst = calculateGST6(subtotal);
@@ -347,7 +341,6 @@ document.querySelectorAll(".addToCart6").forEach(function(button) {
         }));
     });
 });
-// E. UPDATE QUANTITY USING CHANGE EVENT
 document.getElementById("cartItems6")
 .addEventListener("change", function(event) {
     if (event.target.classList.contains("quantityInput6")) {
@@ -362,7 +355,7 @@ document.getElementById("cartItems6")
         }
     }
 });
-// F. REMOVE ITEMS FROM CART
+
 document.getElementById("cartItems6")
 .addEventListener("click", function(event) {
     if (event.target.classList.contains("removeItem6")) {
@@ -389,7 +382,6 @@ document.addEventListener("cartUpdated6", function(event) {
     document.getElementById("orderOutput6").textContent =
         event.detail + " added to cart successfully!";
 });
-// I. PLACE ORDER USING CONFIRM, PROMPT AND ALERT
 document.getElementById("placeOrder6")
 .addEventListener("click", function() {
     if (cart6.length === 0) {
@@ -417,7 +409,7 @@ document.getElementById("placeOrder6")
         displayCart6();
     }
 });
-// J. IIFE: INITIALIZE APPLICATION
+
 (function() {
     displayCart6();
     console.log(canteenName6 + " initialized successfully!");
