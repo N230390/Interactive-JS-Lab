@@ -102,17 +102,13 @@ function showFunctionExamples() {
 }
 
 // MODULE 3: JAVASCRIPT EVENTS
-
 // A. MOUSE EVENTS
-
 const mouseOutput = document.getElementById("mouseOutput");
 const mouseTestButton = document.getElementById("mouseTestButton");
-
 // Click event
 mouseTestButton.addEventListener("click", function() {
     mouseOutput.textContent = "Click event triggered!";
 });
-
 // Double-click event
 mouseTestButton.addEventListener("dblclick", function() {
     mouseOutput.textContent = "Double-click event triggered!";
@@ -127,72 +123,55 @@ mouseTestButton.addEventListener("mouseover", function() {
 mouseTestButton.addEventListener("mouseout", function() {
     mouseOutput.textContent = "Mouseout event triggered!";
 });
-
-
 // B. KEYBOARD EVENTS
-
 const keyboardInput = document.getElementById("keyboardInput");
 const keyOutput = document.getElementById("keyOutput");
 const keyboardTestButton = document.getElementById("keyboardTestButton");
-
 // Keydown event
 keyboardInput.addEventListener("keydown", function(event) {
     keyOutput.textContent = "Key pressed: " + event.key;
 });
-
 // Keyup event
 keyboardInput.addEventListener("keyup", function(event) {
     keyOutput.textContent = "Key released: " + event.key;
 });
-
 // Keyboard Events button
 keyboardTestButton.addEventListener("click", function() {
     keyOutput.textContent = "Type something in the input field to test keyboard events.";
     keyboardInput.focus();
 });
-
-
 // C. FORM EVENTS
-
 const eventForm = document.getElementById("eventForm");
 const customerName = document.getElementById("customerName");
 const formOutput = document.getElementById("formOutput");
-
 // Focus event
 customerName.addEventListener("focus", function() {
     formOutput.textContent = "Input field is focused.";
 });
-
 // Blur event
 customerName.addEventListener("blur", function() {
     formOutput.textContent = "Input field lost focus.";
 });
-
 // Input event
 customerName.addEventListener("input", function() {
     formOutput.textContent = "You are entering: " + customerName.value;
 });
-
 // Change event
 customerName.addEventListener("change", function() {
     formOutput.textContent = "Input value changed to: " + customerName.value;
 });
-
 // Submit event
 eventForm.addEventListener("submit", function(event) {
     event.preventDefault();
-
     formOutput.textContent =
         "Form submitted successfully. Welcome, " +
         customerName.value + "!";
 });
-
 // Form Events button
 document.getElementById("formTestButton")
 .addEventListener("click", function() {
     formOutput.textContent =
         "Enter your name to test the form events.";
-
     customerName.focus();
 });
 // MODULE 4: EVENT TRIGGERS AND EVENT HANDLING
@@ -213,7 +192,6 @@ function showEventMessage() {
     triggerOutput.textContent =
         "addEventListener executed successfully!";
 }
-
 addEventButton.addEventListener("click", showEventMessage);
 // D. removeEventListener()
 document.getElementById("removeEventButton")
@@ -236,10 +214,7 @@ document.getElementById("autoClickButton")
     triggerOutput.textContent =
         "Target button clicked programmatically!";
 });
-
-
 // F. DISPATCHING A CUSTOM EVENT
-
 document.addEventListener("itemAdded", function(event) {
     triggerOutput.textContent =
         "Custom event triggered: " + event.detail;
@@ -251,28 +226,18 @@ document.getElementById("customEventButton")
     });
     document.dispatchEvent(customEvent);
 });
-
 // MODULE 5: JAVASCRIPT POPUP BOXES
-
 const popupOutput = document.getElementById("popupOutput");
-
 // A. ALERT BOX
-
 document.getElementById("alertButton")
 .addEventListener("click", function() {
-
     alert("Your order has been placed successfully!");
-
     popupOutput.textContent = "Alert box displayed successfully.";
 });
-
 // B. CONFIRM BOX
-
 document.getElementById("confirmButton")
 .addEventListener("click", function() {
-
     const result = confirm("Are you sure you want to place your order?");
-
     if (result) {
         popupOutput.textContent = "Order confirmed!";
     } else {
@@ -343,24 +308,18 @@ function displayCart6() {
 
     updateBill6();
 }
-
 // Calculate and display final bill
 function updateBill6() {
-
     const subtotal = calculateSubtotal6();
     const gst = calculateGST6(subtotal);
     const discount = calculateDiscount6(subtotal);
     const finalTotal = subtotal + gst - discount;
-
     document.getElementById("subtotal6").textContent =
         "Subtotal: ₹" + subtotal.toFixed(2);
-
     document.getElementById("gst6").textContent =
         "GST (5%): ₹" + gst.toFixed(2);
-
     document.getElementById("discount6").textContent =
         "Discount (10%): ₹" + discount.toFixed(2);
-
     document.getElementById("total6").textContent =
         "Final Total: ₹" + finalTotal.toFixed(2);
 }
