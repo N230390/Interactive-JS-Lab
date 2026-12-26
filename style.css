@@ -63,11 +63,13 @@ header nav a:hover {
     font-size:16px;
 }
 button{
-    background-color:#FFCC99;
-    color:#154925;
-    padding:10px;
-    border-radius:5px;
-    border:2px solid #154925;
+    background-color: #154925;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 0;
 }
 #scope pre {
     background-color: #e9eee9;
@@ -86,4 +88,152 @@ button{
     border-radius: 6px;
     line-height: 1.6;
     overflow-x: auto;
+}
+
+#events {
+    padding: 20px;
+}
+
+#events h3 {
+    color: #154925;
+    margin-top: 25px;
+}
+
+#events button {
+    background-color: #154925;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 0;
+}
+
+#events input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+#mouseOutput,
+#keyOutput,
+#formOutput {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+#eventTriggers {
+    padding: 20px;
+}
+
+#eventTriggers h3 {
+    color: #154925;
+    margin-top: 25px;
+}
+
+#eventTriggers button {
+    background-color: #154925;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 5px;
+}
+#triggerOutput {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+#popups {
+    padding: 20px;
+}
+#popups h3 {
+    color: #154925;
+    margin-top: 25px;
+}
+#popups button {
+    background-color: #154925;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 0;
+}
+#popupOutput {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+#canteenApp {
+    padding: 20px;
+}
+
+#canteenApp h2,
+#canteenApp h3 {
+    color: #154925;
+    margin-top: 20px;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.menu-card {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-radius: 6px;
+    width: 180px;
+}
+
+#canteenApp button {
+    background-color: #154925;
+    color: white;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#canteenApp input,
+#canteenApp select {
+    padding: 9px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+#cartItems6,
+#orderOutput6 {
+    background-color: #e9eee9;
+    color: #154925;
+    padding: 15px;
+    border-left: 4px solid #ffcc99;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+.cart-row6 {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+}
+#total6 {
+    color: #154925;
 }

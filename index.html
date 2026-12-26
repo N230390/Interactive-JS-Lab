@@ -221,19 +221,115 @@
         </div>
     </div>
     </section>
+    
     <section id="events">
-        <h2>JavaScript Events</h2>
-        <button>Test Events</button>
+        <h2>Module 3: JavaScript Events</h2>
+    <!-- A. Mouse Events -->
+        <h3>A. Mouse Events</h3>
+        <button id="mouseTestButton">Test Mouse Events</button>
+         <p id="mouseOutput">Mouse event output will appear here.</p>
+    <!-- B. Keyboard Events -->
+         <h3>B. Keyboard Events</h3>
+        <input type="text" id="keyboardInput"
+           placeholder="Type something here">
+        <button id="keyboardTestButton">Keyboard Events</button>
+        <p id="keyOutput">Keyboard event output will appear here.</p>
+     <!-- C. Form Events -->
+        <h3>C. Form Events</h3>
+        <form id="eventForm">
+            <input type="text" id="customerName"
+                 placeholder="Enter your name" required>
+            <button type="submit">Submit Form</button>
+        </form>
+     <button id="formTestButton">Form Events</button>
+        <p id="formOutput">Form event output will appear here.</p>
     </section>
-    <section id="triggers">
-        <h2>JavaScript Event Triggers</h2>
-        <button>Trigger Event</button>
+    
+    <section id="eventTriggers">
+        <h2>Module 4: JavaScript Event Triggers and Event Handling</h2>
+        <h3>A. Inline Event Handling</h3>
+        <button onclick="inlineEvent()">
+        Inline Event Handling
+        </button>
+        <h3>B. DOM Event Property</h3>
+        <button id="domEventButton">
+        DOM Event Property
+        </button>
+        <h3>C. addEventListener()</h3>
+        <button id="addEventButton">
+         Add Event Listener
+        </button>
+        <h3>D. removeEventListener()</h3>
+        <button id="removeEventButton">
+         Remove Event Listener
+        </button>
+        <h3>E. Programmatically Triggering Events</h3>
+         <button id="targetButton">
+         Target Button
+        </button>
+        <button id="autoClickButton">
+         Auto Click
+        </button>
+         <h3>F. Custom Events</h3>
+        <button id="customEventButton">
+        Generate Custom Event
+         </button>
+        <p id="triggerOutput">
+        Event output will appear here.
+         </p>
     </section>
-    <section id="popups">
-        <h2>JavaScript Popup Boxes</h2>
-        <button>Alert Box</button>
-        <button>Confirm Order</button>
-        <button>Enter Customer Name</button>
+    <section>
+        <h3>A. Alert Box</h3>
+        <p>Displays a message to the user.</p>
+        <button id="alertButton">Alert Box</button>
+        <h3>B. Confirm Box</h3>
+        <p>Asks the user to confirm or cancel an action.</p>
+        <button id="confirmButton">Confirm Order</button>
+        <h3>C. Prompt Box</h3>
+        <p>Allows the user to enter information.</p>
+        <button id="promptButton">Enter Customer Name</button>
+        <p id="popupOutput">Popup output will appear here.</p>
+    </section>
+    <section id="canteenApp">
+        <h2>Module 6: Campus Canteen Ordering System</h2>
+        <h3>Food Menu</h3>
+        <input type="text" id="foodSearch6"placeholder="Search food items">
+        <div class="menu-container" id="menuContainer6">
+        <div class="menu-card">
+            <h4>Veg Fried Rice</h4>
+            <p>Price: ₹80</p>
+            <button class="addToCart6" data-id="1">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <h4>Chicken Biryani</h4>
+            <p>Price: ₹150</p>
+            <button class="addToCart6" data-id="2">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <h4>Masala Dosa</h4>
+            <p>Price: ₹60</p>
+            <button class="addToCart6" data-id="3">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <h4>Sandwich</h4>
+            <p>Price: ₹50</p>
+            <button class="addToCart6" data-id="4">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <h4>Fresh Juice</h4>
+            <p>Price: ₹40</p>
+            <button class="addToCart6" data-id="5">Add to Cart</button>
+        </div>
+     </div>
+         <h3>Shopping Cart</h3>
+        <div id="cartItems6">Your cart is empty.</div>
+        <h3>Bill Summary</h3>
+        <p id="subtotal6">Subtotal: ₹0</p>
+        <p id="gst6">GST (5%): ₹0</p>
+        <p id="discount6">Discount (10%): ₹0</p>
+        <h3 id="total6">Final Total: ₹0</h3>
+        <button id="placeOrder6">Place Order</button>
+        <p id="orderOutput6">Order details will appear here.</p>
     </section>
 </body>
 </html>
