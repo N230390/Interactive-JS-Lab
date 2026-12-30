@@ -9,327 +9,115 @@
 </head>
 <body>
     <header>
-        <h1>Campus Canteen</h1>
-    <nav>
+    <h1>🍽️ RGUKT Campus Canteen</h1>
+    <nav class="canteen-nav">
         <a href="#home">Home</a>
-        <a href="#variables">Variables & Scope</a>
-        <a href="#functions">Functions</a>
-        <a href="#events">Events</a>
-        <a href="#triggers">Event Triggers</a>
-        <a href="#popups">Popup Boxes</a>
         <a href="#menu">Food Menu</a>
+        <a href="#cart-section6">Shopping Cart</a>
+        <a href="#bill-section6">Bill Summary</a>
     </nav>
     </header>
     <section id="home">
-        <h2>Welcome to Javascript Lab</h2>
-        <p>This project demonstrates JavaScript concepts through a Campus Canteen Ordering System</p>
-    </section>
-    <section id="variables">
-         <h2>JavaScript Variables & Scope</h2>
-        <p class="module-description">
-        Variables are used to store data in JavaScript.
-        JavaScript provides three ways to declare variables:
-        var, let and const.
+        <h2>Welcome to RGUKT Campus Canteen!</h2>
+        <p id="welcome-text">
+            Delicious Food, Happy Campus!
         </p>
-         <div class="concept">
-            <h3>1. var</h3>
-            <p>
-            The var keyword is used to declare variables.
-            It can be reassigned and redeclared.
-             </p>
-        <h4>Example:</h4>
-        <pre>
-        var food = "Dosa";
-        food = "Biryani";
-        console.log(food);
-        </pre>
-         </div>
-        <div class="concept">
-         <h3>2. let</h3>
-             <p>
-            The let keyword declares a block-scoped variable.
-            Its value can be changed, but it cannot be
-            redeclared in the same scope.
-            </p>
-        <h4>Example:</h4>
-        <pre>
-        let price = 60;
-        price = 80;
-        console.log(price);
-        </pre>
-    </div>
-    <div class="concept">
-        <h3>3. const</h3>
         <p>
-            The const keyword declares a block-scoped variable.
-            Its value cannot be reassigned.
+        Order your favourite food from our campus canteen
+        quickly and easily.
         </p>
-        <h4>Example:</h4>
-        <pre>
-        const canteenName = "Campus Canteen";
-        console.log(canteenName);
-        </pre>
-        </div>
-         <button onclick="showVariables()">
-        Run Examples
-         </button>
-        <div id="output">
-        <h3>Output will appear here</h3>
-        </div>
-     </section>
-     <section id="scope">
-        <h2>JavaScript Scope</h2>
-        <p class="intro">
-            Scope determines where variables can be accessed
-            in a JavaScript program. JavaScript has different
-            types of scope.
-        </p>
-        <!-- GLOBAL SCOPE -->
-        <div class="scope-card">
-            <h3>1. Global Scope</h3>
-            <p>
-                A variable declared outside all functions and
-                blocks can be accessed from different parts
-                of the program.
-            </p>
-            <pre>
-            const canteenName = "RGUKT Canteen";
-            function showCanteen() {
-             console.log(canteenName);}
-            </pre>
-        </div>
-        <!-- FUNCTION SCOPE -->
-        <div class="scope-card">
-            <h3>2. Function Scope</h3>
-            <p>
-                Variables declared inside a function are
-                accessible within that function.
-            </p>
-            <pre>
-            function showOrder() {
-            let foodItem = "Biryani";
-             console.log(foodItem);}
-            </pre>
-        </div>
-        <!-- BLOCK SCOPE -->
-        <div class="scope-card">
-            <h3>3. Block Scope</h3>
-            <p>
-                Variables declared using let and const inside
-                a block are accessible only within that block.
-            </p>
-            <pre>
-            if (true) {
-             let quantity = 2;
-             const food = "Dosa";
-             console.log(quantity);
-             console.log(food);}
-            </pre>
-        </div>
-        <!-- LEXICAL SCOPE -->
-        <div class="scope-card">
-            <h3>4. Lexical Scope</h3>
-            <p>
-                An inner function can access variables declared
-                in its outer function.
-            </p>
-            <pre>
-            function orderFood() {
-             let food = "Fried Rice";
-             function displayFood() {
-             console.log(food);}
-              displayFood();}
-            </pre>
-        </div>
-        <!-- DEMONSTRATION BUTTON -->
-        <div class="demo-area">
-            <h3>Explore Scope Demonstration</h3>
-            <p>
-                Click the button below to see the output
-                of all four types of scope.
-            </p>
-            <button onclick="showAllScopes()">
-                Explore All Scopes
-            </button>
-            <div class="output-box">
-                <h3>Output:</h3>
-                <pre id="scopeoutput">
-                Click the button to see the scope demonstrations.
-                </pre>
-            </div>
-        </div>
-    </section>
-    <section id="functions">
-        <h2>JavaScript Functions</h2>
-        <p class="intro">
-        Functions are reusable blocks of code that perform a specific task.
-        They help us avoid repeating the same code.
-    </p>
-    <div class="function-card">
-        <h3>1. Function Declaration</h3>
-        <p>A function defined using the function keyword.</p>
-        <pre>
-        function greet() {
-        return "Welcome to RGUKT Canteen";
-        }
-        </pre>
-    </div>
-    <div class="function-card">
-        <h3>2. Function Expression</h3>
-        <p>A function stored inside a variable.</p>
-        <pre>
-        const welcome = function() {
-        return "Welcome Student";
-        };
-        </pre>
-    </div>
-    <div class="function-card">
-        <h3>3. Arrow Function</h3>
-        <p>A shorter way of writing a function using the arrow symbol.</p>
-        <pre>
-        const add = (a, b) => {
-        return a + b;};
-        </pre>
-    </div>
-    <div class="function-card">
-        <h3>4. Anonymous Function</h3>
-        <p>A function without a name, assigned to a variable here.</p>
-        <pre>
-        const message = function() {
-        return "Order placed successfully";};
-        </pre>
-    </div>
-    <div class="function-card">
-        <h3>5. IIFE</h3>
-        <p>An Immediately Invoked Function Expression runs immediately
-        when it is defined.</p>
-        <pre>
-        (function() {
-        console.log("IIFE executed");})();
-        </pre>
-    </div>
-    <div class="demo-area">
-        <h3>Explore Function Demonstrations</h3>
-        <button onclick="showFunctionExamples()">
-            Execute All Functions
-        </button>
-        <div class="output-box">
-            <h3>Output:</h3>
-            <pre id="functionsOutput">
-            Click the button to see function examples.
-            </pre>
-        </div>
-    </div>
-    </section>
-    
-    <section id="events">
-        <h2>Module 3: JavaScript Events</h2>
-    <!-- A. Mouse Events -->
-        <h3>A. Mouse Events</h3>
-        <button id="mouseTestButton">Test Mouse Events</button>
-         <p id="mouseOutput">Mouse event output will appear here.</p>
-    <!-- B. Keyboard Events -->
-         <h3>B. Keyboard Events</h3>
-        <input type="text" id="keyboardInput"
-           placeholder="Type something here">
-        <button id="keyboardTestButton">Keyboard Events</button>
-        <p id="keyOutput">Keyboard event output will appear here.</p>
-     <!-- C. Form Events -->
-        <h3>C. Form Events</h3>
-        <form id="eventForm">
-            <input type="text" id="customerName"
-                 placeholder="Enter your name" required>
-            <button type="submit">Submit Form</button>
-        </form>
-     <button id="formTestButton">Form Events</button>
-        <p id="formOutput">Form event output will appear here.</p>
-    </section>
-    
-    <section id="triggers">
-        <h2>Module 4: JavaScript Event Triggers and Event Handling</h2>
-        <h3>A. Inline Event Handling</h3>
-        <button onclick="inlineEvent()">
-        Inline Event Handling
-        </button>
-        <h3>B. DOM Event Property</h3>
-        <button id="domEventButton">
-        DOM Event Property
-        </button>
-        <h3>C. addEventListener()</h3>
-        <button id="addEventButton">
-         Add Event Listener
-        </button>
-        <h3>D. removeEventListener()</h3>
-        <button id="removeEventButton">
-         Remove Event Listener
-        </button>
-        <h3>E. Programmatically Triggering Events</h3>
-         <button id="targetButton">
-         Target Button
-        </button>
-        <button id="autoClickButton">
-         Auto Click
-        </button>
-         <h3>F. Custom Events</h3>
-        <button id="customEventButton">
-        Generate Custom Event
-         </button>
-        <p id="triggerOutput">
-        Event output will appear here.
-         </p>
-    </section>
-    <section id="popups">
-        <h3>A. Alert Box</h3>
-        <p>Displays a message to the user.</p>
-        <button id="alertButton">Alert Box</button>
-        <h3>B. Confirm Box</h3>
-        <p>Asks the user to confirm or cancel an action.</p>
-        <button id="confirmButton">Confirm Order</button>
-        <h3>C. Prompt Box</h3>
-        <p>Allows the user to enter information.</p>
-        <button id="promptButton">Enter Customer Name</button>
-        <p id="popupOutput">Popup output will appear here.</p>
+        <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+            Explore Food Menu</button>
     </section>
     <section id="menu">
-        <h2>Module 6: Campus Canteen Ordering System</h2>
-        <h3>Food Menu</h3>
-        <input type="text" id="foodSearch6"placeholder="Search food items">
-        <div class="menu-container" id="menuContainer6">
+    <h2>🍽️ RGUKT Campus Canteen</h2>
+    <p>Order your favourite food at affordable prices!</p>
+    <h3>Our Food Menu</h3>
+    <input type="text"
+           id="foodSearch6"
+           placeholder="🔍 Search food items...">
+    <div class="menu-container" id="menuContainer6">
         <div class="menu-card">
+            <img src="images/vegfriedrice.jpeg"
+                 alt="Veg Fried Rice"
+                 class="food-image">
             <h4>Veg Fried Rice</h4>
+            <p>Delicious vegetable fried rice.</p>
             <p>Price: ₹80</p>
-            <button class="addToCart6" data-id="1">Add to Cart</button>
+            <button class="addToCart6" data-id="1">
+                Add to Cart
+            </button>
         </div>
         <div class="menu-card">
+            <img src="images/biryani.jpeg"
+                 alt="Chicken Biryani"
+                 class="food-image">
+
             <h4>Chicken Biryani</h4>
+            <p>Delicious and aromatic biryani.</p>
             <p>Price: ₹150</p>
-            <button class="addToCart6" data-id="2">Add to Cart</button>
+
+            <button class="addToCart6" data-id="2">
+                Add to Cart
+            </button>
         </div>
         <div class="menu-card">
+            <img src="images/Masaladosa.jpeg"
+                 alt="Masala Dosa"
+                 class="food-image">
             <h4>Masala Dosa</h4>
+            <p>Crispy dosa with potato filling.</p>
             <p>Price: ₹60</p>
-            <button class="addToCart6" data-id="3">Add to Cart</button>
+            <button class="addToCart6" data-id="3">
+                Add to Cart
+            </button>
         </div>
         <div class="menu-card">
+            <img src="images/Sandwich.jpeg"
+                 alt="Sandwich"
+                 class="food-image">
             <h4>Sandwich</h4>
+            <p>Fresh and tasty sandwich.</p>
             <p>Price: ₹50</p>
-            <button class="addToCart6" data-id="4">Add to Cart</button>
+            <button class="addToCart6" data-id="4">
+                Add to Cart
+            </button>
         </div>
         <div class="menu-card">
+            <img src="images/juice.jpeg"
+                 alt="Fresh Juice"
+                 class="food-image">
             <h4>Fresh Juice</h4>
+            <p>Refreshing fresh fruit juice.</p>
             <p>Price: ₹40</p>
-            <button class="addToCart6" data-id="5">Add to Cart</button>
+            <button class="addToCart6" data-id="5">
+                Add to Cart
+            </button>
         </div>
-     </div>
-         <h3>Shopping Cart</h3>
-        <div id="cartItems6">Your cart is empty.</div>
-        <h3>Bill Summary</h3>
-        <p id="subtotal6">Subtotal: ₹0</p>
-        <p id="gst6">GST (5%): ₹0</p>
-        <p id="discount6">Discount (10%): ₹0</p>
-        <h3 id="total6">Final Total: ₹0</h3>
-        <button id="placeOrder6">Place Order</button>
-        <p id="orderOutput6">Order details will appear here.</p>
-    </section>
+        <div class="menu-card">
+            <img src="images/noodels.jpeg"
+                 alt="Noodles"
+                 class="food-image">
+            <h4>Noodles</h4>
+            <p>Yummy Noodles.</p>
+            <p>Price: ₹60</p>
+            <button class="addToCart6" data-id="6">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+    <div class="cart-section" id="cart-section6">
+    <h3>🛒 Shopping Cart</h3>
+    <div id="cartItems6">Your cart is empty.</div>
+    </div>
+    <div class="bill-section" id="bill-section6">
+    <h3>🧾 Bill Summary</h3>
+    <p id="subtotal6">Subtotal: ₹0.00</p>
+    <p id="gst6">GST (5%): ₹0.00</p>
+    <p id="discount6">Discount (10%): ₹0.00</p>
+    <h3 id="total6">Final Total: ₹0.00</h3>
+    <button id="placeOrder6">Place Order</button>
+    <p id="orderOutput6">Order details will appear here.</p>
+    </div>
 </body>
 </html>
