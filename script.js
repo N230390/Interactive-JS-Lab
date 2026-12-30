@@ -600,4 +600,13 @@ placeOrderButton.addEventListener("click", function () {
     }
 });
 displayCart();
-
+const typewriter = new Typewriter("#welcome-text", {
+    loop: true,
+    delay: 75,
+    deleteSpeed: 40
+});
+typewriter
+    .typeString("Delicious Food, Happy Campus!")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
